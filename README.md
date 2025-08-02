@@ -1,8 +1,6 @@
 # Database Explorer
 
-A full-stack application for exploring, querying, and managing databases with an intuitive user interface.
-
-A Java Full Stack React application for visualizing and interacting with database records.
+A Java Full Stack React application for exploring, querying, and managing databases with an intuitive user interface.
 
 ## Features
 
