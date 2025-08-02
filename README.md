@@ -42,4 +42,14 @@ This will require Java and Maven installed.
 # Start frontend
 npm run dev
 ```
+You can add a video thumbnail by using an image that links to your video. For example:
 
+
+## 🖼️ Demo Video
+
+Watch a quick demo of **Database Explorer** in action:
+
+[![Watch the demo](./demo.gif)](https://drive.google.com/file/d/1Wp5WjsomBwZ81MRhCRgQ53pCro6Zu6eB/view)
+
+> **Note:** Click the preview above to watch the full video.  
+> *(If GIF does not load, click the link to view the demo video directly.)*
